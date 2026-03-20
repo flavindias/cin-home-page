@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flaviano Dias Fontes - Desktop</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- XP Desktop -->
+  <div class="desktop" id="desktop">
+
+    <!-- Desktop Icons -->
+    <div class="desktop-icons">
+      <button class="desktop-icon" data-window="profile">
+        <div class="desktop-icon__img">
+          <svg viewBox="0 0 32 32" width="32" height="32"><rect x="2" y="2" width="28" height="28" rx="3" fill="#4a86c8" stroke="#2a56a8" stroke-width="1"/><circle cx="16" cy="12" r="5" fill="#fff" opacity="0.9"/><ellipse cx="16" cy="26" rx="9" ry="7" fill="#fff" opacity="0.9"/></svg>
+        </div>
+        <span>My Profile</span>
+      </button>
+      <button class="desktop-icon" data-window="experience">
+        <div class="desktop-icon__img">
+          <svg viewBox="0 0 32 32" width="32" height="32"><rect x="4" y="6" width="24" height="20" rx="1" fill="#f5d442" stroke="#c4a020" stroke-width="1"/><rect x="4" y="6" width="24" height="4" rx="1" fill="#e8c520"/><rect x="8" y="14" width="16" height="2" rx="1" fill="#c4a020" opacity="0.5"/><rect x="8" y="18" width="12" height="2" rx="1" fill="#c4a020" opacity="0.5"/><rect x="8" y="22" width="14" height="2" rx="1" fill="#c4a020" opacity="0.5"/></svg>
+        </div>
+        <span>Experience</span>
+      </button>
+      <button class="desktop-icon" data-window="education">
+        <div class="desktop-icon__img">
+          <svg viewBox="0 0 32 32" width="32" height="32"><polygon points="16,4 2,12 16,20 30,12" fill="#2a56a8"/><rect x="6" y="14" width="20" height="10" rx="1" fill="#4a86c8"/><rect x="14" y="20" width="4" height="8" fill="#2a56a8"/><rect x="10" y="28" width="12" height="2" rx="1" fill="#1a3668"/></svg>
+        </div>
+        <span>Education</span>
+      </button>
+      <button class="desktop-icon" data-window="skills">
+        <div class="desktop-icon__img">
+          <svg viewBox="0 0 32 32" width="32" height="32"><rect x="3" y="3" width="26" height="26" rx="3" fill="#5a5a5a" stroke="#3a3a3a" stroke-width="1"/><rect x="6" y="8" width="8" height="3" rx="1" fill="#4ade80"/><rect x="6" y="14" width="12" height="3" rx="1" fill="#60a5fa"/><rect x="6" y="20" width="10" height="3" rx="1" fill="#f59e0b"/><rect x="18" y="8" width="8" height="3" rx="1" fill="#f472b6"/></svg>
+        </div>
+        <span>Skills</span>
+      </button>
+      <button class="desktop-icon" data-window="contact">
+        <div class="desktop-icon__img">
+          <svg viewBox="0 0 32 32" width="32" height="32"><rect x="2" y="7" width="28" height="18" rx="2" fill="#e8e8e0" stroke="#a0a090" stroke-width="1"/><polygon points="2,7 16,18 30,7" fill="#d0d0c8" stroke="#a0a090" stroke-width="1"/><line x1="2" y1="25" x2="12" y2="17" stroke="#a0a090" stroke-width="0.5"/><line x1="30" y1="25" x2="20" y2="17" stroke="#a0a090" stroke-width="0.5"/></svg>
+        </div>
+        <span>Contact</span>
+      </button>
+    </div>
+
+    <!-- ==================== PROFILE WINDOW ==================== -->
+    <div class="xp-window" id="win-profile" data-id="profile" style="left:60px;top:40px;width:440px;">
+      <div class="xp-window__titlebar">
+        <div class="xp-window__titlebar-icon">
+          <svg viewBox="0 0 16 16" width="14" height="14"><circle cx="8" cy="6" r="3" fill="#fff"/><ellipse cx="8" cy="14" rx="5" ry="4" fill="#fff"/></svg>
+        </div>
+        <span class="xp-window__title">My Profile - Flaviano Dias Fontes</span>
+        <div class="xp-window__controls">
+          <button class="xp-btn xp-btn--minimize" data-action="minimize" aria-label="Minimize"></button>
+          <button class="xp-btn xp-btn--maximize" data-action="maximize" aria-label="Maximize"></button>
+          <button class="xp-btn xp-btn--close" data-action="close" aria-label="Close"></button>
+        </div>
+      </div>
+      <div class="xp-window__toolbar">
+        <span class="xp-toolbar-label">Address:</span>
+        <div class="xp-toolbar-address">C:\Users\Flaviano\Profile</div>
+      </div>
+      <div class="xp-window__body xp-window__body--no-pad">
+        <div class="mp">
+          <!-- Cover -->
+          <div class="mp__cover">
+            <div class="mp__cover-pattern"></div>
+          </div>
+
+          <!-- Avatar floating over cover -->
+          <div class="mp__avatar-row">
+            <div class="mp__avatar">
+              <img src="photo.jpg" alt="Flaviano Dias Fontes">
+            </div>
+            <div class="mp__actions">
+              <a href="mailto:flavindias@msn.com" class="mp__btn mp__btn--primary">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                Message
+              </a>
+              <a href="https://linkedin.com/in/flavindias" target="_blank" rel="noopener" class="mp__btn">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                Connect
+              </a>
+            </div>
+          </div>
+
+          <!-- Identity -->
+          <div class="mp__identity">
+            <h1 class="mp__name">Flaviano Dias Fontes<span class="mp__credential">, MSc.</span></h1>
+            <p class="mp__headline">Tech Lead &middot; Full-Stack Developer &middot; R&amp;D</p>
+            <p class="mp__loc">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Recife, Pernambuco, Brazil
+              <span class="mp__status-pill"><span class="mp__status-dot"></span> Available</span>
+            </p>
+          </div>
+
+          <!-- Stats row -->
+          <div class="mp__stats">
+            <div class="mp__stat">
+              <span class="mp__stat-num">10+</span>
+              <span class="mp__stat-label">Years Exp.</span>
+            </div>
+            <div class="mp__stat">
+              <span class="mp__stat-num">9</span>
+              <span class="mp__stat-label">Companies</span>
+            </div>
+            <div class="mp__stat">
+              <span class="mp__stat-num">3</span>
+              <span class="mp__stat-label">Languages</span>
+            </div>
+            <div class="mp__stat">
+              <span class="mp__stat-num">MSc.</span>
+              <span class="mp__stat-label">Degree</span>
+            </div>
+          </div>
+
+          <!-- About card -->
+          <div class="mp__card">
+            <h3 class="mp__card-title">About</h3>
+            <p class="mp__card-text">Building scalable systems &amp; leading engineering teams for 10+ years. From iOS apps to cloud-native architectures, IoT integrations to real-time data pipelines.</p>
+          </div>
+
+          <!-- Languages card -->
+          <div class="mp__card">
+            <h3 class="mp__card-title">Languages</h3>
+            <div class="mp__lang-list">
+              <div class="mp__lang">
+                <span class="mp__lang-flag">&#x1F1E7;&#x1F1F7;</span>
+                <span class="mp__lang-name">Portugu&ecirc;s</span>
+                <span class="mp__lang-badge mp__lang-badge--native">Native</span>
+              </div>
+              <div class="mp__lang">
+                <span class="mp__lang-flag">&#x1F1FA;&#x1F1F8;</span>
+                <span class="mp__lang-name">English</span>
+                <span class="mp__lang-badge">Professional</span>
+              </div>
+              <div class="mp__lang">
+                <span class="mp__lang-flag">&#x1F1EB;&#x1F1F7;</span>
+                <span class="mp__lang-name">Fran&ccedil;ais</span>
+                <span class="mp__lang-badge">Intermediate</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Links card -->
+          <div class="mp__card">
+            <h3 class="mp__card-title">Links</h3>
+            <div class="mp__links">
+              <a href="mailto:flavindias@msn.com" class="mp__link-item">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                <span>flavindias@msn.com</span>
+              </a>
+              <a href="mailto:fdf2@cin.ufpe.br" class="mp__link-item">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 0 3 3 6 3s6-3 6-3v-5"/></svg>
+                <span>fdf2@cin.ufpe.br</span>
+              </a>
+              <a href="https://github.com/flavindias" target="_blank" rel="noopener" class="mp__link-item">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                <span>github.com/flavindias</span>
+              </a>
+              <a href="https://linkedin.com/in/flavindias" target="_blank" rel="noopener" class="mp__link-item">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                <span>linkedin.com/in/flavindias</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== EXPERIENCE WINDOW ==================== -->
+    <div class="xp-window" id="win-experience" data-id="experience" style="left:320px;top:80px;width:520px;">
+      <div class="xp-window__titlebar">
+        <div class="xp-window__titlebar-icon">
+          <svg viewBox="0 0 16 16" width="14" height="14"><rect x="2" y="3" width="12" height="10" rx="1" fill="#f5d442"/><rect x="2" y="3" width="12" height="2" rx="1" fill="#e8c520"/></svg>
+        </div>
+        <span class="xp-window__title">Work Experience</span>
+        <div class="xp-window__controls">
+          <button class="xp-btn xp-btn--minimize" data-action="minimize" aria-label="Minimize"></button>
+          <button class="xp-btn xp-btn--maximize" data-action="maximize" aria-label="Maximize"></button>
+          <button class="xp-btn xp-btn--close" data-action="close" aria-label="Close"></button>
+        </div>
+      </div>
+      <div class="xp-window__toolbar">
+        <span class="xp-toolbar-label">Address:</span>
+        <div class="xp-toolbar-address">C:\Users\Flaviano\Experience</div>
+      </div>
+      <div class="xp-window__body xp-window__body--scroll">
+        <div class="timeline">
+          <div class="timeline__item timeline__item--current">
+            <div class="timeline__dot"></div>
+            <div class="timeline__date">Feb 2024 &mdash; Present</div>
+            <div class="timeline__role">Software Developer</div>
+            <div class="timeline__company">FindUP Technology</div>
+            <div class="timeline__desc">Full-stack development of scalable software solutions.</div>
+            <div class="timeline__tags"><span>TypeScript</span><span>React</span><span>Node.js</span><span>AWS</span></div>
+          </div>
+          <div class="timeline__item">
+            <div class="timeline__dot"></div>
+            <div class="timeline__date">Mar 2023 &mdash; Feb 2024</div>
+            <div class="timeline__role">Tech Lead</div>
+            <div class="timeline__company">SENAI PE</div>
+            <div class="timeline__desc">Led technical teams and architecture decisions.</div>
+            <div class="timeline__tags"><span>Leadership</span><span>Architecture</span><span>Agile</span></div>
+          </div>
+          <div class="timeline__item">
+            <div class="timeline__dot"></div>
+            <div class="timeline__date">Apr 2021 &mdash; Mar 2023</div>
+            <div class="timeline__role">Tech Lead</div>
+            <div class="timeline__company">LaCETI</div>
+            <div class="timeline__desc">Led cross-functional dev team. CI/CD pipelines with Jenkins, Docker, Terraform. Scalable cloud apps on AWS.</div>
+            <div class="timeline__tags"><span>TypeScript</span><span>Docker</span><span>Terraform</span><span>AWS</span><span>Jenkins</span></div>
+          </div>
+          <div class="timeline__item">
+            <div class="timeline__dot"></div>
+            <div class="timeline__date">Feb 2020 &mdash; Mar 2021</div>
+            <div class="timeline__role">Scientific Researcher</div>
+            <div class="timeline__company">LaCETI</div>
+            <div class="timeline__desc">R&amp;D in software dev &amp; systems integration. RESTful &amp; GraphQL APIs. React UIs. Apache Kafka integrations.</div>
+            <div class="timeline__tags"><span>React</span><span>Python</span><span>GraphQL</span><span>Kafka</span><span>MongoDB</span></div>
+          </div>
+          <div class="timeline__item">
+            <div class="timeline__dot"></div>
+            <div class="timeline__date">Feb 2022 &mdash; Apr 2022</div>
+            <div class="timeline__role">Technical Consultant</div>
+            <div class="timeline__company">SENAI Innovation Institute for ICT</div>
+            <div class="timeline__desc">OWASP security best practices. IoT pub-sub architectures.</div>
+            <div class="timeline__tags"><span>OWASP</span><span>IoT</span><span>Security</span></div>
+          </div>
+          <div class="timeline__item">
+            <div class="timeline__dot"></div>
+            <div class="timeline__date">May 2019 &mdash; Dec 2019</div>
+            <div class="timeline__role">Mobile Developer</div>
+            <div class="timeline__company">Saber Tecnologias Educacionais</div>
+            <div class="timeline__desc">Mobile app for UnaSUS / Ministry of Health.</div>
+            <div class="timeline__tags"><span>Mobile</span><span>UX</span><span>Healthcare</span></div>
+          </div>
+          <div class="timeline__item">
+            <div class="timeline__dot"></div>
+            <div class="timeline__date">Jan 2018 &mdash; Mar 2019</div>
+            <div class="timeline__role">Tech Manager</div>
+            <div class="timeline__company">RenoveJ&aacute;</div>
+            <div class="timeline__desc">Platform dev, geolocation-based franchise management.</div>
+            <div class="timeline__tags"><span>Geolocation</span><span>Platform</span></div>
+          </div>
+          <div class="timeline__item">
+            <div class="timeline__dot"></div>
+            <div class="timeline__date">Oct 2015 &mdash; Nov 2017</div>
+            <div class="timeline__role">Software Developer / Intern</div>
+            <div class="timeline__company">FindUP</div>
+            <div class="timeline__desc">iOS dev with Swift, Firebase geolocation, PHP/CakePHP APIs.</div>
+            <div class="timeline__tags"><span>Swift</span><span>iOS</span><span>Firebase</span><span>PHP</span></div>
+          </div>
+          <div class="timeline__item">
+            <div class="timeline__dot"></div>
+            <div class="timeline__date">Oct 2013 &mdash; Dec 2014</div>
+            <div class="timeline__role">Research Intern</div>
+            <div class="timeline__company">SWQuality Consultoria e Sistemas</div>
+            <div class="timeline__desc">Agile (Scrum, Kanban), CMMI, WordPress, UX/UI for Redmine.</div>
+            <div class="timeline__tags"><span>Scrum</span><span>WordPress</span><span>UX</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== EDUCATION WINDOW ==================== -->
+    <div class="xp-window" id="win-education" data-id="education" style="left:180px;top:200px;width:400px;">
+      <div class="xp-window__titlebar">
+        <div class="xp-window__titlebar-icon">
+          <svg viewBox="0 0 16 16" width="14" height="14"><polygon points="8,2 1,6 8,10 15,6" fill="#fff"/><rect x="3" y="7" width="10" height="5" fill="#fff" opacity="0.7"/></svg>
+        </div>
+        <span class="xp-window__title">Education</span>
+        <div class="xp-window__controls">
+          <button class="xp-btn xp-btn--minimize" data-action="minimize" aria-label="Minimize"></button>
+          <button class="xp-btn xp-btn--maximize" data-action="maximize" aria-label="Maximize"></button>
+          <button class="xp-btn xp-btn--close" data-action="close" aria-label="Close"></button>
+        </div>
+      </div>
+      <div class="xp-window__body">
+        <div class="edu-panel">
+          <div class="edu-item">
+            <div class="edu-item__icon">&#x1F393;</div>
+            <div class="edu-item__info">
+              <div class="edu-item__degree">Master of Science in Computer Science</div>
+              <div class="edu-item__school">Universidade Federal de Pernambuco (UFPE)</div>
+              <div class="edu-item__focus">Interaction &amp; Media</div>
+              <div class="edu-item__year">2019 &mdash; 2022</div>
+            </div>
+          </div>
+          <div class="xp-hr"></div>
+          <div class="edu-item">
+            <div class="edu-item__icon">&#x1F4DA;</div>
+            <div class="edu-item__info">
+              <div class="edu-item__degree">Bachelor of Science in Information Systems</div>
+              <div class="edu-item__school">Universidade Federal Rural de Pernambuco (UFRPE)</div>
+              <div class="edu-item__year">2011 &mdash; 2018</div>
+            </div>
+          </div>
+          <div class="xp-hr"></div>
+          <div class="edu-item">
+            <div class="edu-item__icon">&#x1F4E1;</div>
+            <div class="edu-item__info">
+              <div class="edu-item__degree">Telecommunications Systems Technician</div>
+              <div class="edu-item__school">IFPE &mdash; Campus Recife</div>
+              <div class="edu-item__year">2010 &mdash; 2013</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== SKILLS WINDOW ==================== -->
+    <div class="xp-window" id="win-skills" data-id="skills" style="left:520px;top:160px;width:380px;">
+      <div class="xp-window__titlebar">
+        <div class="xp-window__titlebar-icon">
+          <svg viewBox="0 0 16 16" width="14" height="14"><rect x="2" y="2" width="12" height="12" rx="2" fill="#5a5a5a"/><rect x="4" y="5" width="4" height="2" fill="#4ade80"/><rect x="4" y="9" width="6" height="2" fill="#60a5fa"/></svg>
+        </div>
+        <span class="xp-window__title">Skills &amp; Technologies</span>
+        <div class="xp-window__controls">
+          <button class="xp-btn xp-btn--minimize" data-action="minimize" aria-label="Minimize"></button>
+          <button class="xp-btn xp-btn--maximize" data-action="maximize" aria-label="Maximize"></button>
+          <button class="xp-btn xp-btn--close" data-action="close" aria-label="Close"></button>
+        </div>
+      </div>
+      <div class="xp-window__body">
+        <div class="skills-panel">
+          <fieldset class="xp-fieldset">
+            <legend>Frontend &amp; Mobile</legend>
+            <div class="skill-bars">
+              <div class="skill-row"><span class="skill-row__name">React.js</span><div class="skill-row__bar"><div class="skill-row__fill" style="width:90%"></div></div></div>
+              <div class="skill-row"><span class="skill-row__name">TypeScript</span><div class="skill-row__bar"><div class="skill-row__fill" style="width:92%"></div></div></div>
+              <div class="skill-row"><span class="skill-row__name">Swift / iOS</span><div class="skill-row__bar"><div class="skill-row__fill" style="width:75%"></div></div></div>
+              <div class="skill-row"><span class="skill-row__name">Figma / UX</span><div class="skill-row__bar"><div class="skill-row__fill" style="width:80%"></div></div></div>
+            </div>
+          </fieldset>
+          <fieldset class="xp-fieldset">
+            <legend>Backend &amp; Data</legend>
+            <div class="skill-bars">
+              <div class="skill-row"><span class="skill-row__name">Node.js</span><div class="skill-row__bar"><div class="skill-row__fill skill-row__fill--blue" style="width:92%"></div></div></div>
+              <div class="skill-row"><span class="skill-row__name">Python</span><div class="skill-row__bar"><div class="skill-row__fill skill-row__fill--blue" style="width:85%"></div></div></div>
+              <div class="skill-row"><span class="skill-row__name">PostgreSQL</span><div class="skill-row__bar"><div class="skill-row__fill skill-row__fill--blue" style="width:88%"></div></div></div>
+              <div class="skill-row"><span class="skill-row__name">GraphQL</span><div class="skill-row__bar"><div class="skill-row__fill skill-row__fill--blue" style="width:90%"></div></div></div>
+            </div>
+          </fieldset>
+          <fieldset class="xp-fieldset">
+            <legend>DevOps &amp; Cloud</legend>
+            <div class="skill-bars">
+              <div class="skill-row"><span class="skill-row__name">Docker</span><div class="skill-row__bar"><div class="skill-row__fill skill-row__fill--orange" style="width:88%"></div></div></div>
+              <div class="skill-row"><span class="skill-row__name">Terraform</span><div class="skill-row__bar"><div class="skill-row__fill skill-row__fill--orange" style="width:85%"></div></div></div>
+              <div class="skill-row"><span class="skill-row__name">AWS</span><div class="skill-row__bar"><div class="skill-row__fill skill-row__fill--orange" style="width:85%"></div></div></div>
+              <div class="skill-row"><span class="skill-row__name">CI/CD</span><div class="skill-row__bar"><div class="skill-row__fill skill-row__fill--orange" style="width:85%"></div></div></div>
+            </div>
+          </fieldset>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== CONTACT WINDOW ==================== -->
+    <div class="xp-window" id="win-contact" data-id="contact" style="left:400px;top:300px;width:360px;">
+      <div class="xp-window__titlebar">
+        <div class="xp-window__titlebar-icon">
+          <svg viewBox="0 0 16 16" width="14" height="14"><rect x="1" y="4" width="14" height="9" rx="1" fill="#e8e8e0" stroke="#a0a090" stroke-width="0.5"/><polygon points="1,4 8,9 15,4" fill="#d0d0c8"/></svg>
+        </div>
+        <span class="xp-window__title">Contact - Outlook Express</span>
+        <div class="xp-window__controls">
+          <button class="xp-btn xp-btn--minimize" data-action="minimize" aria-label="Minimize"></button>
+          <button class="xp-btn xp-btn--maximize" data-action="maximize" aria-label="Maximize"></button>
+          <button class="xp-btn xp-btn--close" data-action="close" aria-label="Close"></button>
+        </div>
+      </div>
+      <div class="xp-window__body">
+        <div class="contact-panel">
+          <div class="contact-form">
+            <div class="contact-row">
+              <label class="contact-label">To:</label>
+              <div class="contact-field">flavindias@msn.com</div>
+            </div>
+            <div class="contact-row">
+              <label class="contact-label">Subject:</label>
+              <div class="contact-field">Let's work together!</div>
+            </div>
+            <div class="xp-hr"></div>
+            <p class="contact-body">Interested in working together? Reach out through any channel below:</p>
+            <div class="contact-links">
+              <a href="mailto:flavindias@msn.com" class="xp-button-link">
+                <span class="xp-button-link__icon">&#x2709;</span>
+                flavindias@msn.com
+              </a>
+              <a href="mailto:fdf2@cin.ufpe.br" class="xp-button-link">
+                <span class="xp-button-link__icon">&#x1F393;</span>
+                fdf2@cin.ufpe.br
+              </a>
+              <a href="https://github.com/flavindias" target="_blank" rel="noopener" class="xp-button-link">
+                <span class="xp-button-link__icon">&#x1F4BB;</span>
+                GitHub Profile
+              </a>
+              <a href="https://linkedin.com/in/flavindias" target="_blank" rel="noopener" class="xp-button-link">
+                <span class="xp-button-link__icon">&#x1F310;</span>
+                LinkedIn Profile
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ==================== TASKBAR ==================== -->
+  <div class="taskbar">
+    <button class="start-btn" id="startBtn">
+      <div class="start-btn__logo">
+        <svg viewBox="0 0 16 16" width="16" height="16">
+          <rect x="1" y="1" width="6" height="6" rx="1" fill="#ff4444"/>
+          <rect x="9" y="1" width="6" height="6" rx="1" fill="#44bb44"/>
+          <rect x="1" y="9" width="6" height="6" rx="1" fill="#4488ff"/>
+          <rect x="9" y="9" width="6" height="6" rx="1" fill="#ffbb44"/>
+        </svg>
+      </div>
+      <span>start</span>
+    </button>
+    <div class="taskbar__divider"></div>
+    <div class="taskbar__windows" id="taskbarWindows">
+      <button class="taskbar__win-btn taskbar__win-btn--active" data-target="profile">My Profile</button>
+      <button class="taskbar__win-btn taskbar__win-btn--active" data-target="experience">Experience</button>
+      <button class="taskbar__win-btn taskbar__win-btn--active" data-target="education">Education</button>
+      <button class="taskbar__win-btn taskbar__win-btn--active" data-target="skills">Skills</button>
+      <button class="taskbar__win-btn taskbar__win-btn--active" data-target="contact">Contact</button>
+    </div>
+    <div class="taskbar__tray">
+      <span class="taskbar__tray-icon">&#x1F50A;</span>
+      <span class="taskbar__clock" id="clock"></span>
+    </div>
+  </div>
+
+  <!-- ==================== SYMBIAN MOBILE SHELL ==================== -->
+  <div class="symbian" id="symbian">
+    <!-- Status bar -->
+    <div class="sym-status">
+      <span class="sym-status__carrier">NOKIA</span>
+      <div class="sym-status__right">
+        <span class="sym-status__signal">
+          <span></span><span></span><span></span><span></span><span></span>
+        </span>
+        <span class="sym-status__battery">
+          <span></span><span></span><span></span><span></span>
+        </span>
+        <span class="sym-status__clock" id="symClock"></span>
+      </div>
+    </div>
+
+    <!-- Symbian screen area -->
+    <div class="sym-screen" id="symScreen">
+
+      <!-- HOME VIEW (app grid) -->
+      <div class="sym-view sym-view--active" id="symHome">
+        <div class="sym-home-header">
+          <img src="photo.jpg" alt="Flaviano" class="sym-home-avatar">
+          <div>
+            <div class="sym-home-name">Flaviano Dias Fontes</div>
+            <div class="sym-home-sub">Tech Lead &middot; MSc.</div>
+          </div>
+        </div>
+        <div class="sym-app-grid">
+          <button class="sym-app" data-view="symProfile">
+            <div class="sym-app__icon sym-app__icon--blue">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M20 21a8 8 0 1 0-16 0"/></svg>
+            </div>
+            <span>Profile</span>
+          </button>
+          <button class="sym-app" data-view="symExperience">
+            <div class="sym-app__icon sym-app__icon--amber">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>
+            </div>
+            <span>Experience</span>
+          </button>
+          <button class="sym-app" data-view="symEducation">
+            <div class="sym-app__icon sym-app__icon--green">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 0 3 3 6 3s6-3 6-3v-5"/></svg>
+            </div>
+            <span>Education</span>
+          </button>
+          <button class="sym-app" data-view="symSkills">
+            <div class="sym-app__icon sym-app__icon--purple">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </div>
+            <span>Skills</span>
+          </button>
+          <button class="sym-app" data-view="symContact">
+            <div class="sym-app__icon sym-app__icon--red">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <span>Contact</span>
+          </button>
+          <button class="sym-app" data-view="symLangs">
+            <div class="sym-app__icon sym-app__icon--teal">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </div>
+            <span>Languages</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- PROFILE VIEW -->
+      <div class="sym-view" id="symProfile">
+        <div class="sym-topbar">
+          <button class="sym-back" data-back>&larr;</button>
+          <span class="sym-topbar__title">Profile</span>
+        </div>
+        <div class="sym-scroll">
+          <div class="sym-profile-hero">
+            <img src="photo.jpg" alt="Flaviano" class="sym-profile-photo">
+            <h2 class="sym-profile-name">Flaviano Dias Fontes, MSc.</h2>
+            <p class="sym-profile-role">Tech Lead &middot; Full-Stack Developer &middot; R&amp;D</p>
+            <p class="sym-profile-loc">&#x1F4CD; Recife, Pernambuco, Brazil</p>
+            <span class="sym-badge-avail">&#x25CF; Available</span>
+          </div>
+          <div class="sym-list-card">
+            <div class="sym-list-card__title">About</div>
+            <p class="sym-list-card__text">Building scalable systems &amp; leading engineering teams for 10+ years. From iOS apps to cloud-native architectures, IoT integrations to real-time data pipelines.</p>
+          </div>
+          <div class="sym-stats-row">
+            <div class="sym-stat-box"><strong>10+</strong><small>Years</small></div>
+            <div class="sym-stat-box"><strong>9</strong><small>Companies</small></div>
+            <div class="sym-stat-box"><strong>3</strong><small>Languages</small></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- EXPERIENCE VIEW -->
+      <div class="sym-view" id="symExperience">
+        <div class="sym-topbar">
+          <button class="sym-back" data-back>&larr;</button>
+          <span class="sym-topbar__title">Experience</span>
+        </div>
+        <div class="sym-scroll">
+          <div class="sym-list-item"><div class="sym-list-item__dot sym-list-item__dot--green"></div><div><strong>Software Developer</strong><br><span class="sym-muted">FindUP Technology &middot; 2024&ndash;Now</span></div></div>
+          <div class="sym-list-item"><div class="sym-list-item__dot"></div><div><strong>Tech Lead</strong><br><span class="sym-muted">SENAI PE &middot; 2023&ndash;2024</span></div></div>
+          <div class="sym-list-item"><div class="sym-list-item__dot"></div><div><strong>Tech Lead</strong><br><span class="sym-muted">LaCETI &middot; 2021&ndash;2023</span></div></div>
+          <div class="sym-list-item"><div class="sym-list-item__dot"></div><div><strong>Scientific Researcher</strong><br><span class="sym-muted">LaCETI &middot; 2020&ndash;2021</span></div></div>
+          <div class="sym-list-item"><div class="sym-list-item__dot"></div><div><strong>Technical Consultant</strong><br><span class="sym-muted">SENAI Innovation &middot; 2022</span></div></div>
+          <div class="sym-list-item"><div class="sym-list-item__dot"></div><div><strong>Mobile Developer</strong><br><span class="sym-muted">Saber Tecnologias &middot; 2019</span></div></div>
+          <div class="sym-list-item"><div class="sym-list-item__dot"></div><div><strong>Tech Manager</strong><br><span class="sym-muted">RenoveJ&aacute; &middot; 2018&ndash;2019</span></div></div>
+          <div class="sym-list-item"><div class="sym-list-item__dot"></div><div><strong>Software Developer</strong><br><span class="sym-muted">FindUP &middot; 2015&ndash;2017</span></div></div>
+          <div class="sym-list-item"><div class="sym-list-item__dot"></div><div><strong>Research Intern</strong><br><span class="sym-muted">SWQuality &middot; 2013&ndash;2014</span></div></div>
+        </div>
+      </div>
+
+      <!-- EDUCATION VIEW -->
+      <div class="sym-view" id="symEducation">
+        <div class="sym-topbar">
+          <button class="sym-back" data-back>&larr;</button>
+          <span class="sym-topbar__title">Education</span>
+        </div>
+        <div class="sym-scroll">
+          <div class="sym-list-item"><span class="sym-list-emoji">&#x1F393;</span><div><strong>MSc. Computer Science</strong><br><span class="sym-muted">UFPE &middot; 2019&ndash;2022</span><br><span class="sym-muted">Interaction &amp; Media</span></div></div>
+          <div class="sym-list-item"><span class="sym-list-emoji">&#x1F4DA;</span><div><strong>BSc. Information Systems</strong><br><span class="sym-muted">UFRPE &middot; 2011&ndash;2018</span></div></div>
+          <div class="sym-list-item"><span class="sym-list-emoji">&#x1F4E1;</span><div><strong>Telecom Technician</strong><br><span class="sym-muted">IFPE &middot; 2010&ndash;2013</span></div></div>
+        </div>
+      </div>
+
+      <!-- SKILLS VIEW -->
+      <div class="sym-view" id="symSkills">
+        <div class="sym-topbar">
+          <button class="sym-back" data-back>&larr;</button>
+          <span class="sym-topbar__title">Skills</span>
+        </div>
+        <div class="sym-scroll">
+          <div class="sym-skill-group">
+            <div class="sym-skill-group__title">Frontend</div>
+            <div class="sym-skill-row"><span>React.js</span><div class="sym-bar"><div class="sym-bar__fill sym-bar__fill--g" style="width:90%"></div></div></div>
+            <div class="sym-skill-row"><span>TypeScript</span><div class="sym-bar"><div class="sym-bar__fill sym-bar__fill--g" style="width:92%"></div></div></div>
+            <div class="sym-skill-row"><span>Swift/iOS</span><div class="sym-bar"><div class="sym-bar__fill sym-bar__fill--g" style="width:75%"></div></div></div>
+          </div>
+          <div class="sym-skill-group">
+            <div class="sym-skill-group__title">Backend</div>
+            <div class="sym-skill-row"><span>Node.js</span><div class="sym-bar"><div class="sym-bar__fill sym-bar__fill--b" style="width:92%"></div></div></div>
+            <div class="sym-skill-row"><span>Python</span><div class="sym-bar"><div class="sym-bar__fill sym-bar__fill--b" style="width:85%"></div></div></div>
+            <div class="sym-skill-row"><span>PostgreSQL</span><div class="sym-bar"><div class="sym-bar__fill sym-bar__fill--b" style="width:88%"></div></div></div>
+          </div>
+          <div class="sym-skill-group">
+            <div class="sym-skill-group__title">DevOps</div>
+            <div class="sym-skill-row"><span>Docker</span><div class="sym-bar"><div class="sym-bar__fill sym-bar__fill--o" style="width:88%"></div></div></div>
+            <div class="sym-skill-row"><span>AWS</span><div class="sym-bar"><div class="sym-bar__fill sym-bar__fill--o" style="width:85%"></div></div></div>
+            <div class="sym-skill-row"><span>Terraform</span><div class="sym-bar"><div class="sym-bar__fill sym-bar__fill--o" style="width:85%"></div></div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CONTACT VIEW -->
+      <div class="sym-view" id="symContact">
+        <div class="sym-topbar">
+          <button class="sym-back" data-back>&larr;</button>
+          <span class="sym-topbar__title">Contact</span>
+        </div>
+        <div class="sym-scroll">
+          <a href="mailto:flavindias@msn.com" class="sym-contact-item"><span class="sym-contact-icon">&#x2709;</span><div><strong>Email</strong><br><span class="sym-muted">flavindias@msn.com</span></div></a>
+          <a href="mailto:fdf2@cin.ufpe.br" class="sym-contact-item"><span class="sym-contact-icon">&#x1F393;</span><div><strong>Academic Email</strong><br><span class="sym-muted">fdf2@cin.ufpe.br</span></div></a>
+          <a href="https://github.com/flavindias" target="_blank" rel="noopener" class="sym-contact-item"><span class="sym-contact-icon">&#x1F4BB;</span><div><strong>GitHub</strong><br><span class="sym-muted">flavindias</span></div></a>
+          <a href="https://linkedin.com/in/flavindias" target="_blank" rel="noopener" class="sym-contact-item"><span class="sym-contact-icon">&#x1F310;</span><div><strong>LinkedIn</strong><br><span class="sym-muted">flavindias</span></div></a>
+        </div>
+      </div>
+
+      <!-- LANGUAGES VIEW -->
+      <div class="sym-view" id="symLangs">
+        <div class="sym-topbar">
+          <button class="sym-back" data-back>&larr;</button>
+          <span class="sym-topbar__title">Languages</span>
+        </div>
+        <div class="sym-scroll">
+          <div class="sym-list-item"><span class="sym-list-emoji">&#x1F1E7;&#x1F1F7;</span><div><strong>Portugu&ecirc;s</strong><br><span class="sym-muted">Native / Bilingual</span></div></div>
+          <div class="sym-list-item"><span class="sym-list-emoji">&#x1F1FA;&#x1F1F8;</span><div><strong>English</strong><br><span class="sym-muted">Professional Working</span></div></div>
+          <div class="sym-list-item"><span class="sym-list-emoji">&#x1F1EB;&#x1F1F7;</span><div><strong>Fran&ccedil;ais</strong><br><span class="sym-muted">Intermediate</span></div></div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Symbian softkeys -->
+    <div class="sym-softkeys">
+      <button class="sym-softkey" id="symSoftkeyLeft">Options</button>
+      <button class="sym-softkey sym-softkey--center" id="symSoftkeyCenter">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10"/></svg>
+      </button>
+      <button class="sym-softkey" id="symSoftkeyRight">Back</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
